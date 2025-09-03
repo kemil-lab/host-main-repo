@@ -1,0 +1,9 @@
+[submodule "apps/app1"]
+	path = apps/app1
+	url = https://github.com/kemil-lab/app1-repo.git
+[submodule "apps/app2"]
+	path = apps/app2
+	url = https://github.com/kemil-lab/app2-repo.git
+[submodule "apps/app3"]
+	path = apps/app3
+	url = https://github.com/kemil-lab/app3-repo.git
